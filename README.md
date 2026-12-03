@@ -1,4 +1,3 @@
-# corner-table-cafe-financial-analysis
 # The Corner Table Café – Financial Analysis
 
 ## Project Overview
